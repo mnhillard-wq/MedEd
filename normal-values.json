@@ -3,7 +3,7 @@
   "version": "0.1",
   "created": "2026-10-01",
   "provenance": "Built after 30 April 2026. No text from the disclosed 30 April 2026 cases or templates.",
-  "age_band": { "label": "10 months", "range_months": [9, 12], "note": "One band for now, matched to Megan Morris. Add bands as cases need them." },
+  "age_band": { "label": "10 months", "range_months": [9, 12], "note": "One band for now, matched to the first case built. Add bands as cases need them." },
   "how_to_use": "Entries with status 'authored' are descriptive normal findings written for this platform and shown to learners. Entries with status 'needs-source' hold no numbers and are not shown. Numeric reference ranges are added only after they are checked against a retrieved source, then status becomes 'verified' and source fields are filled. A case's own abnormal values always override anything here.",
   "status_key": {
     "authored": "Descriptive normal written for the platform. Not a numeric claim. Tag AUTHORED.",

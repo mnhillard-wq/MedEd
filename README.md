@@ -4,7 +4,7 @@ WCM-internal pediatrics learning platform prototype.
 
 ## Layout
 
-- docs/ is the only folder that is published. Student-facing pages only: index.html, the Kayla Novak and Megan Morris cases, the two resource pages, normal-values.json, and the Kayla handout. Files sit side by side because the pages link to each other by file name.
+- docs/ is the only folder that is published. Student-facing pages only: index.html, the Kayla Novak case, the two resource pages, normal-values.json, and the Kayla handout. Files sit side by side because the pages link to each other by file name.
 - cases/ holds case sources: agent prompts, knowledge banks, rubrics, authoring sheets, test results. Not published.
 - grading/ holds the checklist and the script that pulls grades. Faculty only. Not published.
 
